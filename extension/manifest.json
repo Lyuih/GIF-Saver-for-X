@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "GIF Saver for X (Twitter)",
+  "short_name": "X GIF Saver",
+  "description": "Save looping GIFs from X (Twitter) posts. Convert them in your browser and choose high quality or a smaller file.",
+  "version": "1.1.0",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "GIF Saver for X",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["downloads", "offscreen", "storage"],
+  "host_permissions": [
+    "https://video.twimg.com/*",
+    "https://pbs.twimg.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": [
+      "https://x.com/*",
+      "https://www.x.com/*",
+      "https://mobile.x.com/*",
+      "https://twitter.com/*",
+      "https://www.twitter.com/*",
+      "https://mobile.twitter.com/*"
+    ],
+    "js": ["media.js", "i18n.js", "content.js"],
+    "css": ["content.css"]
+  }]
+}

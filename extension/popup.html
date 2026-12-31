@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="name">GIF Saver for X</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="i18n.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="icons/mark.svg" width="36" height="36" alt="">
+    <h1 data-i18n="name">GIF Saver for X</h1>
+    <select id="language" aria-label="Language">
+      <option lang="en" value="en">English</option>
+      <option lang="zh-CN" value="zh-CN">简体中文</option>
+    </select>
+  </header>
+  <main>
+    <section id="results" hidden>
+      <h2><span data-i18n="results">GIFs on this page</span> <span id="count"></span></h2>
+      <ul id="items"></ul>
+    </section>
+    <section id="empty" hidden>
+      <svg viewBox="0 0 132 84" width="132" height="84" aria-hidden="true">
+        <rect x="26" y="15" width="68" height="50" rx="10" transform="rotate(-13 60 40)" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="39" y="21" width="68" height="50" rx="10" fill="var(--paper)" stroke="var(--accent)" stroke-width="2"/>
+        <path d="M48 32h49M48 60h49" stroke="var(--line)" stroke-width="4" stroke-dasharray="5 4"/>
+        <path d="M68 39q0-2 2-1l12 7q2 1 0 2l-12 7q-2 1-2-1z" fill="var(--accent)"/>
+        <path d="M112 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9M15 40q1 5 6 6-5 1-6 6-1-5-6-6 5-1 6-6" fill="#20c897"/>
+      </svg>
+      <h2 id="empty-title"></h2>
+      <p id="hint"></p>
+      <a id="open" href="https://x.com/" target="_blank" rel="noreferrer" hidden><span data-i18n="open">Open X</span> <span aria-hidden="true">↗</span></a>
+    </section>
+    <fieldset>
+      <legend data-i18n="quality">GIF quality</legend>
+      <div class="modes">
+        <label>
+          <input type="radio" name="quality" value="clear" checked>
+          <span data-i18n="clear">High quality</span>
+          <small data-i18n="clearLimit">Up to 720 px · 20 fps</small>
+        </label>
+        <label>
+          <input type="radio" name="quality" value="compact">
+          <span data-i18n="compact">Smaller file</span>
+          <small data-i18n="compactLimit">Up to 420 px · 12 fps</small>
+        </label>
+      </div>
+    </fieldset>
+  </main>
+  <footer>
+    <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+      <path d="M12 2 3.5 5.5V11c0 5.2 4 9.3 8.5 11 4.5-1.7 8.5-5.8 8.5-11V5.5zM8.5 11.5 11 14l5-5"/>
+    </svg>
+    <span data-i18n="privacy">GIFs are converted on your device.</span>
+  </footer>
+  <template id="item">
+    <li>
+      <div class="preview"><span>GIF</span><img alt="" referrerpolicy="no-referrer"></div>
+      <div class="info"><strong></strong><small></small></div>
+      <button type="button" aria-live="polite">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
+        </svg>
+        <span>Save GIF</span>
+      </button>
+    </li>
+  </template>
+</body>
+</html>

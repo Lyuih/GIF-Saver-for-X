@@ -1,0 +1,16 @@
+GIF Saver for X (Twitter) 1.1.0
+
+Install in Chrome or Microsoft Edge on desktop (version 116 or later)
+
+1. Extract the ZIP file to a folder you plan to keep.
+2. Open chrome://extensions/ in Chrome or edge://extensions/ in Edge.
+3. Turn on Developer mode and click Load unpacked.
+4. Choose the folder containing this file and manifest.json.
+5. Refresh any X tabs that are already open.
+
+Click Save GIF in the top right corner of a GIF on X. The file appears in
+your browser's Downloads list. Conversion runs on your own device.
+
+Open the extension from the browser toolbar to see GIFs on the current page,
+choose High quality or Smaller file, or change the language. English is the
+default. Your language and quality settings are saved on this device.
