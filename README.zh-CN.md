@@ -1,6 +1,6 @@
 # GIF Saver for X (Twitter) · 拾帧
 
-[English](README.md) · 简体中文
+[English](README.md) · 简体中文 · [MIT 许可证](LICENSE)
 
 在 X（Twitter）帖子里点击「Save GIF」（保存 GIF），即可把动图保存到浏览器的下载目录。支持桌面版 Chrome 和 Microsoft Edge 116 及以上版本。扩展包含运行时所需的全部文件，使用时无需安装 Node.js 或 FFmpeg。
 

@@ -1,6 +1,6 @@
 # GIF Saver for X (Twitter)
 
-English · [简体中文](README.zh-CN.md)
+English · [简体中文](README.zh-CN.md) · [MIT License](LICENSE)
 
 Click **Save GIF** on an X post to download a looping GIF. Conversion runs locally in Chrome or Microsoft Edge on desktop, version 116 or later. The extension comes with the encoder and needs no additional software.
 
